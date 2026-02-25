@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fityânu Sidqine | Héritage de Baye Niass & Enseignements de Sangue Barham Ndiaye</title>
+    <meta name="description" content="Découvrez l'héritage spirituel de Cheikh Ibrahim Niass (Baye Niass) et les enseignements de Mawlana Sangue Barham Ndiaye. Œuvres, Biographie, Hikma, Enseignements et podcasts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --emerald: #0d5c4a;
+            --emerald-dark: #084236;
+            --emerald-light: #1a7d64;
+            --gold: #c9a227;
+            --gold-light: #e4c156;
+            --gold-muted: #a88b1f;
+            --cream: #faf7f0;
+            --cream-dark: #f0ebe0;
+            --ink: #1a1a18;
+            --ink-light: #3d3d38;
+            --ink-muted: #6b6b63;
+            --white: #ffffff;
+            --blue-dark: #1a3a52;
+            --blue-med: #2d5a7b;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-arabic: 'Amiri', 'Noto Naskh Arabic', serif;
+            --font-body: 'Cormorant Garamond', Georgia, serif;
+            --space-xs: 0.5rem;
+            --space-sm: 1rem;
+            --space-md: 1.5rem;
+            --space-lg: 2.5rem;
+            --space-xl: 4rem;
+            --space-2xl: 6rem;
+            --transition-fast: 0.2s ease;
+            --transition-medium: 0.4s ease;
+            --transition-slow: 0.6s ease;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { font-size: 16px; scroll-behavior: smooth; }
+        body { font-family: var(--font-body); background-color: var(--cream); color: var(--ink); line-height: 1.7; overflow-x: hidden; }
+
+        /* ===== PATTERN ===== */
+        .pattern-overlay {
+            position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+            opacity: 0.04; pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L60 30L30 60L0 30L30 0z' fill='none' stroke='%23000' stroke-width='0.5'/%3E%3Cpath d='M30 10L50 30L30 50L10 30L30 10z' fill='none' stroke='%23000' stroke-width='0.5'/%3E%3Ccircle cx='30' cy='30' r='8' fill='none' stroke='%23000' stroke-width='0.5'/%3E%3C/svg%3E");
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(250, 247, 240, 0.97); backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(13, 92, 74, 0.1); transition: var(--transition-medium);
+        }
+        .header.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.08); }
+        .header-inner {
+            max-width: 1400px; margin: 0 auto; padding: 0.75rem var(--space-md);
+            display: flex; align-items: center; justify-content: space-between;
+        }
+        .logo { display: flex; align-items: center; gap: var(--space-sm); text-decoration: none; color: var(--emerald); }
+        .logo-icon {
+            width: 48px; height: 48px;
+            background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            position: relative; overflow: hidden; flex-shrink: 0;
+        }
+        .logo-icon::before { content:''; position:absolute; width:28px; height:28px; border:2px solid var(--gold); transform:rotate(45deg); }
+        .logo-icon::after { content:''; position:absolute; width:8px; height:8px; background:var(--gold); border-radius:50%; }
+        .logo-text { display: flex; flex-direction: column; }
+        .logo-title { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; letter-spacing: 0.02em; }
+        .logo-arabic { font-family: var(--font-arabic); font-size: 0.95rem; color: var(--gold-muted); }
+
+        .nav-desktop { display: none; }
+        @media (min-width: 1024px) { .nav-desktop { display: flex; align-items: center; gap: var(--space-md); } }
+        .nav-link {
+            font-family: var(--font-display); font-size: 1.05rem; font-weight: 500;
+            color: var(--ink-light); text-decoration: none; position: relative;
+            padding: var(--space-xs) 0; transition: var(--transition-fast);
+        }
+        .nav-link::after { content:''; position:absolute; bottom:0; left:0; width:0; height:2px; background:var(--gold); transition:var(--transition-fast); }
+        .nav-link:hover { color: var(--emerald); }
+        .nav-link:hover::after { width: 100%; }
+        .nav-dropdown { position: relative; }
+        .nav-dropdown-content {
+            position: absolute; top: 100%; left: 50%;
+            transform: translateX(-50%) translateY(10px);
+            background: var(--white); border-radius: 12px; padding: var(--space-xs);
+            min-width: 220px; box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+            opacity: 0; visibility: hidden; transition: var(--transition-fast); z-index: 100;
+        }
+        .nav-dropdown:hover .nav-dropdown-content { opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+        .nav-dropdown-link {
+            display: block; padding: 0.5rem var(--space-sm); color: var(--ink-light);
+            text-decoration: none; border-radius: 8px; transition: var(--transition-fast); font-size: 0.95rem;
+        }
+        .nav-dropdown-link:hover { background: var(--cream); color: var(--emerald); }
+
+        .mobile-menu-btn { display:flex; flex-direction:column; gap:5px; padding:10px; background:none; border:none; cursor:pointer; }
+        @media (min-width:1024px) { .mobile-menu-btn { display:none; } }
+        .mobile-menu-btn span { width:24px; height:2px; background:var(--emerald); transition:var(--transition-fast); display:block; }
+        .mobile-menu-btn.active span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
+        .mobile-menu-btn.active span:nth-child(2) { opacity:0; }
+        .mobile-menu-btn.active span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
+
+        .mobile-menu {
+            position:fixed; top:0; left:0; right:0; bottom:0;
+            background:var(--cream); z-index:999;
+            padding:100px var(--space-md) var(--space-lg);
+            transform:translateX(100%); transition:var(--transition-medium); overflow-y:auto;
+        }
+        .mobile-menu.active { transform:translateX(0); }
+        .mobile-nav-link {
+            display:block; font-family:var(--font-display); font-size:1.4rem; font-weight:500;
+            color:var(--ink); text-decoration:none; padding:var(--space-sm) 0;
+            border-bottom:1px solid rgba(13,92,74,0.1);
+        }
+        .mobile-nav-sub { padding-left:var(--space-md); }
+        .mobile-nav-sub a { font-size:1.05rem; color:var(--ink-muted); }
+
+        /* ===== HERO ===== */
+        .hero {
+            min-height: 100vh; display: flex; align-items: center; position: relative;
+            background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 50%, var(--emerald-light) 100%);
+            overflow: hidden; padding-top: 80px;
+        }
+        .hero-bg-pattern {
+            position:absolute; inset:0; opacity:0.08;
+            background-image:url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 0L100 50L50 100L0 50L50 0z' fill='none' stroke='%23fff' stroke-width='0.5'/%3E%3Cpath d='M50 20L80 50L50 80L20 50L50 20z' fill='none' stroke='%23fff' stroke-width='0.5'/%3E%3Cpath d='M50 35L65 50L50 65L35 50L50 35z' fill='none' stroke='%23fff' stroke-width='0.5'/%3E%3Ccircle cx='50' cy='50' r='5' fill='%23c9a227' opacity='0.5'/%3E%3C/svg%3E");
+        }
+        .hero-glow {
+            position:absolute; width:600px; height:600px;
+            background:radial-gradient(circle, rgba(201,162,39,0.15) 0%, transparent 70%);
+            top:50%; left:50%; transform:translate(-50%,-50%); animation:pulse 4s ease-in-out infinite;
+        }
+        @keyframes pulse { 0%,100%{transform:translate(-50%,-50%) scale(1); opacity:0.5;} 50%{transform:translate(-50%,-50%) scale(1.1); opacity:0.8;} }
+        .hero-content { max-width:1400px; margin:0 auto; padding:var(--space-xl) var(--space-md); position:relative; z-index:1; text-align:center; }
+        .hero-badge {
+            display:inline-flex; align-items:center; gap:var(--space-xs);
+            background:rgba(255,255,255,0.1); backdrop-filter:blur(10px);
+            padding:var(--space-xs) var(--space-md); border-radius:100px;
+            margin-bottom:var(--space-lg); animation:fadeInUp 0.8s ease forwards;
+        }
+        .hero-badge span { font-family:var(--font-display); color:var(--cream); font-size:0.9rem; letter-spacing:0.1em; text-transform:uppercase; }
+        .hero-badge-dot { width:8px; height:8px; background:var(--gold); border-radius:50%; }
+        .hero-title-arabic { font-family:var(--font-arabic); font-size:clamp(2rem,6vw,4rem); color:var(--gold); margin-bottom:var(--space-sm); animation:fadeInUp 0.8s 0.1s ease forwards; opacity:0; }
+        .hero-title { font-family:var(--font-display); font-size:clamp(2.5rem,8vw,5rem); font-weight:600; color:var(--white); line-height:1.1; margin-bottom:var(--space-md); animation:fadeInUp 0.8s 0.2s ease forwards; opacity:0; }
+        .hero-subtitle { font-family:var(--font-display); font-size:clamp(1.1rem,2.5vw,1.4rem); color:rgba(255,255,255,0.85); max-width:700px; margin:0 auto var(--space-xl); animation:fadeInUp 0.8s 0.3s ease forwards; opacity:0; }
+        @keyframes fadeInUp { from{opacity:0; transform:translateY(30px);} to{opacity:1; transform:translateY(0);} }
+        .hero-ctas { display:flex; flex-wrap:wrap; gap:var(--space-sm); justify-content:center; animation:fadeInUp 0.8s 0.4s ease forwards; opacity:0; }
+        .btn { display:inline-flex; align-items:center; gap:var(--space-xs); font-family:var(--font-display); font-size:1rem; font-weight:500; padding:var(--space-sm) var(--space-lg); border-radius:100px; text-decoration:none; transition:var(--transition-fast); cursor:pointer; border:none; }
+        .btn-primary { background:var(--gold); color:var(--ink); }
+        .btn-primary:hover { background:var(--gold-light); transform:translateY(-2px); box-shadow:0 10px 30px rgba(201,162,39,0.3); }
+        .btn-outline { background:transparent; color:var(--white); border:1.5px solid rgba(255,255,255,0.4); }
+        .btn-outline:hover { background:rgba(255,255,255,0.1); transform:translateY(-2px); }
+        .btn-icon { width:18px; height:18px; }
+        .hero-portraits {
+            display: flex; gap: var(--space-lg); justify-content: center; margin-top: var(--space-xl);
+            animation: fadeInUp 0.8s 0.5s ease forwards; opacity: 0; flex-wrap: wrap;
+        }
+        .hero-portrait-card {
+            display: flex; flex-direction: column; align-items: center; gap: var(--space-sm);
+            background: rgba(255,255,255,0.08); backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.15); border-radius: 20px;
+            padding: var(--space-md); min-width: 200px;
+        }
+        .hero-portrait-img {
+            width: 120px; height: 120px; border-radius: 50%;
+            border: 3px solid var(--gold); object-fit: cover; overflow: hidden;
+            background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center;
+        }
+        .hero-portrait-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+        .hero-portrait-img .placeholder-icon { width: 60px; height: 60px; opacity: 0.5; }
+        .hero-portrait-name { font-family: var(--font-display); color: var(--white); font-size: 1rem; font-weight: 600; text-align: center; }
+        .hero-portrait-role { font-family: var(--font-arabic); color: var(--gold); font-size: 0.85rem; text-align: center; }
+
+        /* ===== QUICK NAV ===== */
+        .quick-nav { background: var(--emerald-dark); padding: var(--space-md); }
+        .quick-nav-inner { max-width:1400px; margin:0 auto; display:flex; gap:var(--space-sm); overflow-x:auto; padding-bottom:4px; }
+        .quick-card {
+            display:flex; align-items:center; gap:var(--space-sm);
+            background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1);
+            border-radius:16px; padding:var(--space-sm) var(--space-md);
+            text-decoration:none; transition:var(--transition-fast); flex-shrink:0;
+        }
+        .quick-card:hover { background:rgba(255,255,255,0.12); transform:translateY(-2px); }
+        .quick-card-icon { width:40px; height:40px; background:rgba(201,162,39,0.2); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+        .quick-card-icon svg { width:20px; height:20px; stroke:var(--gold); }
+        .quick-card-title { font-family:var(--font-display); font-size:1rem; font-weight:600; color:var(--white); }
+        .quick-card-desc { font-size:0.8rem; color:rgba(255,255,255,0.55); }
+
+        /* ===== SECTIONS ===== */
+        .section { padding: var(--space-2xl) var(--space-md); position: relative; }
+        .section-inner { max-width: 1400px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: var(--space-xl); }
+        .section-label { font-family:var(--font-display); font-size:0.9rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold-muted); margin-bottom:var(--space-sm); }
+        .section-title { font-family:var(--font-display); font-size:clamp(2rem,5vw,3rem); font-weight:600; color:var(--ink); line-height:1.2; }
+        .section-title-arabic { font-family:var(--font-arabic); font-size:1.5rem; color:var(--emerald); margin-top:var(--space-xs); }
+        .section-desc { font-size:1.1rem; color:var(--ink-muted); max-width:600px; margin:var(--space-md) auto 0; }
+        .bg-white { background: var(--white); }
+        .bg-cream { background: var(--cream); }
+        .bg-emerald { background: linear-gradient(135deg, var(--emerald-dark), var(--emerald)); }
+
+        /* ===== PILLARS / BIOGRAPHIES ===== */
+        .pillars-grid { display:grid; gap:var(--space-lg); }
+        @media (min-width:1024px) { .pillars-grid { grid-template-columns:repeat(2,1fr); } }
+        .pillar-card { position:relative; border-radius:24px; overflow:hidden; background:var(--cream); transition:var(--transition-medium); }
+        .pillar-card:hover { transform:translateY(-8px); box-shadow:0 20px 60px rgba(0,0,0,0.1); }
+        .pillar-header { padding:var(--space-xl) var(--space-lg); background:linear-gradient(135deg, var(--emerald-dark), var(--emerald)); position:relative; overflow:hidden; }
+        .pillar-card:nth-child(2) .pillar-header { background:linear-gradient(135deg, var(--blue-dark), var(--blue-med)); }
+        .pillar-pattern { position:absolute; inset:0; opacity:0.1; background-image:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='40' cy='40' r='30' fill='none' stroke='%23fff' stroke-width='0.5'/%3E%3Ccircle cx='40' cy='40' r='20' fill='none' stroke='%23fff' stroke-width='0.5'/%3E%3Cpath d='M40 10L40 70M10 40L70 40' stroke='%23fff' stroke-width='0.5'/%3E%3C/svg%3E"); }
+        .pillar-photo { width:100px; height:100px; border-radius:50%; border:3px solid var(--gold); overflow:hidden; margin-bottom:var(--space-md); position:relative; background:rgba(255,255,255,0.1); display:flex; align-items:center; justify-content:center; }
+        .pillar-photo img { width:100%; height:100%; object-fit:cover; }
+        .pillar-photo .ph-placeholder { width:50px; height:50px; opacity:0.4; }
+        .pillar-title { font-family:var(--font-display); font-size:2rem; font-weight:600; color:var(--white); position:relative; margin-bottom:var(--space-xs); }
+        .pillar-title-arabic { font-family:var(--font-arabic); font-size:1.8rem; color:var(--gold); position:relative; }
+        .pillar-dates { font-family:var(--font-display); font-size:0.95rem; color:rgba(255,255,255,0.6); position:relative; margin-top:4px; }
+        .pillar-content { padding:var(--space-lg); }
+        .pillar-desc { color:var(--ink-muted); margin-bottom:var(--space-md); line-height:1.8; }
+        .pillar-links { display:flex; flex-wrap:wrap; gap:var(--space-xs); }
+        .pillar-link { display:inline-flex; align-items:center; gap:6px; padding:var(--space-xs) var(--space-sm); background:var(--white); border-radius:100px; text-decoration:none; color:var(--ink-light); font-size:0.9rem; transition:var(--transition-fast); border:1px solid var(--cream-dark); }
+        .pillar-link:hover { background:var(--emerald); color:var(--white); border-color:var(--emerald); }
+        .pillar-link svg { width:16px; height:16px; }
+
+        /* ===== BIOGRAPHY PAGE ===== */
+        .bio-section { padding: var(--space-2xl) var(--space-md); }
+        .bio-grid { display:grid; gap:var(--space-xl); }
+        @media (min-width:1024px) { .bio-grid { grid-template-columns: 1fr 2fr; align-items: start; } }
+        .bio-photo-box { text-align: center; }
+        .bio-photo-main {
+            width: 280px; height: 340px; margin: 0 auto var(--space-md);
+            border-radius: 20px; overflow: hidden; border: 4px solid var(--gold);
+            background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
+            display: flex; align-items: center; justify-content: center; position: relative;
+        }
+        .bio-photo-main img { width:100%; height:100%; object-fit:cover; }
+        .bio-photo-main .ph-lg { width:100px; height:100px; opacity:0.3; stroke:var(--gold); }
+        .bio-photo-name { font-family:var(--font-display); font-size:1.5rem; font-weight:600; color:var(--ink); }
+        .bio-photo-arabic { font-family:var(--font-arabic); font-size:1.3rem; color:var(--emerald); }
+        .bio-content h2 { font-family:var(--font-display); font-size:2rem; font-weight:600; color:var(--ink); margin-bottom:var(--space-md); }
+        .bio-content p { color:var(--ink-muted); line-height:1.9; margin-bottom:var(--space-md); font-size:1.05rem; }
+        .bio-content .quote-block {
+            border-left: 4px solid var(--gold); padding: var(--space-md) var(--space-lg);
+            background: var(--cream-dark); border-radius: 0 12px 12px 0; margin: var(--space-md) 0;
+        }
+        .bio-content .quote-block p { font-family:var(--font-arabic); font-size:1.3rem; color:var(--emerald); margin-bottom:0; }
+        .bio-tags { display:flex; flex-wrap:wrap; gap:var(--space-xs); margin-top:var(--space-md); }
+        .bio-tag { background:var(--emerald); color:var(--white); padding:4px 14px; border-radius:100px; font-size:0.85rem; }
+
+        /* ===== HIKMA ===== */
+        .hikma-grid { display:grid; gap:var(--space-md); }
+        @media (min-width:768px) { .hikma-grid { grid-template-columns:repeat(2,1fr); } }
+        @media (min-width:1200px) { .hikma-grid { grid-template-columns:repeat(3,1fr); } }
+        .hikma-card {
+            background:var(--white); border-radius:20px; padding:var(--space-lg);
+            border-left:4px solid var(--gold); transition:var(--transition-fast);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+        }
+        .hikma-card:hover { transform:translateY(-4px); box-shadow:0 12px 40px rgba(0,0,0,0.08); }
+        .hikma-number { font-family:var(--font-arabic); font-size:2rem; color:var(--gold); opacity:0.4; float:right; }
+        .hikma-arabic { font-family:var(--font-arabic); font-size:1.3rem; color:var(--emerald); margin-bottom:var(--space-xs); line-height:1.9; direction:rtl; }
+        .hikma-french { font-size:0.95rem; color:var(--ink-muted); font-style:italic; line-height:1.7; }
+        .hikma-source { font-size:0.8rem; color:var(--gold-muted); margin-top:var(--space-xs); }
+
+        /* ===== ENSEIGNEMENTS ===== */
+        .enseignement-grid { display:grid; gap:var(--space-md); }
+        @media (min-width:768px) { .enseignement-grid { grid-template-columns:repeat(2,1fr); } }
+        @media (min-width:1024px) { .enseignement-grid { grid-template-columns:repeat(3,1fr); } }
+        .ens-card { background:var(--white); border-radius:20px; overflow:hidden; transition:var(--transition-fast); }
+        .ens-card:hover { transform:translateY(-4px); box-shadow:0 15px 40px rgba(0,0,0,0.08); }
+        .ens-cover { height:160px; background:linear-gradient(135deg, var(--emerald), var(--emerald-light)); position:relative; display:flex; align-items:center; justify-content:center; }
+        .ens-cover.audio { background:linear-gradient(135deg, #6b4423, #8b5a2b); }
+        .ens-cover.hikma { background:linear-gradient(135deg, #4a3728, #6b4e37); }
+        .ens-cover.tafsir { background:linear-gradient(135deg, var(--blue-dark), var(--blue-med)); }
+        .ens-icon { width:60px; height:60px; background:rgba(255,255,255,0.15); border-radius:50%; display:flex; align-items:center; justify-content:center; }
+        .ens-icon svg { width:28px; height:28px; stroke:var(--white); fill:none; }
+        .ens-badge { position:absolute; top:12px; right:12px; background:var(--gold); color:var(--ink); font-size:0.75rem; font-weight:600; padding:4px 10px; border-radius:100px; }
+        .ens-body { padding:var(--space-md); }
+        .ens-title { font-family:var(--font-display); font-size:1.15rem; font-weight:600; color:var(--ink); margin-bottom:var(--space-xs); }
+        .ens-meta { display:flex; gap:var(--space-sm); align-items:center; font-size:0.85rem; color:var(--ink-muted); }
+        .ens-meta svg { width:14px; height:14px; stroke:var(--ink-muted); }
+        .audio-player { background:var(--cream-dark); border-radius:12px; padding:var(--space-sm); margin-top:var(--space-sm); }
+        .audio-player audio { width:100%; border-radius:8px; }
+
+        /* ===== LIBRARY / LIVRES ===== */
+        .library-grid { display:grid; gap:var(--space-md); }
+        @media (min-width:640px) { .library-grid { grid-template-columns:repeat(2,1fr); } }
+        @media (min-width:1024px) { .library-grid { grid-template-columns:repeat(4,1fr); } }
+        .book-card { background:var(--white); border-radius:16px; overflow:hidden; transition:var(--transition-fast); text-decoration:none; color:inherit; }
+        .book-card:hover { transform:translateY(-4px); box-shadow:0 12px 40px rgba(0,0,0,0.08); }
+        .book-cover { height:200px; background:linear-gradient(135deg, var(--emerald), var(--emerald-light)); display:flex; align-items:center; justify-content:center; }
+        .book-cover-inner { text-align:center; }
+        .book-cover-text { font-family:var(--font-arabic); font-size:2rem; color:rgba(255,255,255,0.9); }
+        .book-info { padding:var(--space-md); }
+        .book-title { font-family:var(--font-display); font-size:1.1rem; font-weight:600; color:var(--ink); }
+        .book-author { font-size:0.9rem; color:var(--ink-muted); margin:4px 0; }
+        .book-meta { display:flex; gap:6px; flex-wrap:wrap; margin-top:var(--space-xs); }
+        .book-tag { background:var(--cream-dark); padding:3px 10px; border-radius:100px; font-size:0.8rem; color:var(--ink-muted); }
+
+        /* ===== GALLERY / PHOTOS ===== */
+        .gallery-grid { display:grid; gap:var(--space-sm); }
+        @media (min-width:640px) { .gallery-grid { grid-template-columns:repeat(2,1fr); } }
+        @media (min-width:1024px) { .gallery-grid { grid-template-columns:repeat(4,1fr); } }
+        .gallery-item {
+            border-radius:16px; overflow:hidden; aspect-ratio:4/3;
+            background:var(--cream-dark); position:relative; cursor:pointer;
+        }
+        .gallery-item img { width:100%; height:100%; object-fit:cover; transition:var(--transition-medium); }
+        .gallery-item:hover img { transform:scale(1.05); }
+        .gallery-placeholder {
+            width:100%; height:100%; display:flex; flex-direction:column;
+            align-items:center; justify-content:center; gap:var(--space-xs);
+            background:linear-gradient(135deg, var(--cream-dark), var(--cream));
+        }
+        .gallery-placeholder svg { width:40px; height:40px; stroke:var(--emerald); opacity:0.4; }
+        .gallery-placeholder p { font-size:0.85rem; color:var(--ink-muted); }
+
+        /* ===== CONTACT ===== */
+        .contact-grid { display:grid; gap:var(--space-xl); }
+        @media (min-width:1024px) { .contact-grid { grid-template-columns:1fr 1fr; align-items:start; } }
+        .contact-info h3 { font-family:var(--font-display); font-size:2rem; font-weight:600; color:var(--ink); margin-bottom:var(--space-md); }
+        .contact-info p { color:var(--ink-muted); line-height:1.8; margin-bottom:var(--space-lg); }
+        .contact-item { display:flex; align-items:center; gap:var(--space-md); margin-bottom:var(--space-md); }
+        .contact-icon { width:52px; height:52px; background:var(--emerald); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+        .contact-icon svg { width:22px; height:22px; stroke:var(--white); }
+        .contact-item-text strong { display:block; font-weight:600; font-size:1.05rem; }
+        .contact-item-text a { color:var(--emerald); text-decoration:none; }
+        .contact-form { background:var(--white); border-radius:24px; padding:var(--space-xl); box-shadow:0 4px 30px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom:var(--space-md); }
+        .form-group label { display:block; font-weight:500; margin-bottom:6px; color:var(--ink-light); }
+        .form-group input, .form-group textarea, .form-group select {
+            width:100%; padding:var(--space-sm); border:1.5px solid var(--cream-dark);
+            border-radius:12px; font-family:var(--font-body); font-size:1rem; color:var(--ink);
+            background:var(--cream); transition:var(--transition-fast); outline:none;
+        }
+        .form-group input:focus, .form-group textarea:focus { border-color:var(--emerald); background:var(--white); }
+        .form-group textarea { min-height:150px; resize:vertical; }
+
+        /* ===== NEWSLETTER ===== */
+        .newsletter-section { background:linear-gradient(135deg, var(--emerald-dark), var(--emerald)); position:relative; overflow:hidden; }
+        .newsletter-content { text-align:center; position:relative; z-index:1; max-width:600px; margin:0 auto; }
+        .newsletter-content .section-label { color:var(--gold-light); }
+        .newsletter-content .section-title { color:var(--white); }
+        .newsletter-content .section-desc { color:rgba(255,255,255,0.8); }
+        .newsletter-form { display:flex; gap:var(--space-sm); margin-top:var(--space-lg); flex-wrap:wrap; justify-content:center; }
+        .newsletter-input { padding:var(--space-sm) var(--space-md); border:none; border-radius:100px; font-family:var(--font-body); font-size:1rem; flex:1; min-width:260px; background:rgba(255,255,255,0.15); color:var(--white); outline:none; backdrop-filter:blur(10px); }
+        .newsletter-input::placeholder { color:rgba(255,255,255,0.6); }
+        .newsletter-input:focus { background:rgba(255,255,255,0.2); }
+
+        /* ===== FOOTER ===== */
+        .footer { background:var(--ink); color:var(--cream); padding:var(--space-2xl) var(--space-md) var(--space-lg); }
+        .footer-inner { max-width:1400px; margin:0 auto; }
+        .footer-grid { display:grid; gap:var(--space-xl); margin-bottom:var(--space-xl); }
+        @media (min-width:768px) { .footer-grid { grid-template-columns:2fr 1fr 1fr 1fr; } }
+        .footer-brand {}
+        .footer-logo { display:flex; align-items:center; gap:var(--space-sm); margin-bottom:var(--space-md); }
+        .footer-logo-icon { width:40px; height:40px; background:var(--emerald); border-radius:50%; display:flex; align-items:center; justify-content:center; position:relative; flex-shrink:0; }
+        .footer-logo-icon::before { content:''; position:absolute; width:20px; height:20px; border:2px solid var(--gold); transform:rotate(45deg); }
+        .footer-logo-text { font-family:var(--font-display); font-size:1.3rem; font-weight:600; }
+        .footer-desc { color:rgba(250,247,240,0.6); font-size:0.95rem; line-height:1.7; margin-bottom:var(--space-md); }
+        .footer-contact-info { color:rgba(250,247,240,0.7); font-size:0.9rem; line-height:2; }
+        .footer-contact-info a { color:var(--gold-light); text-decoration:none; }
+        .footer-contact-info a:hover { text-decoration:underline; }
+        .footer-title { font-family:var(--font-display); font-size:1.1rem; font-weight:600; margin-bottom:var(--space-md); color:var(--gold); }
+        .footer-links { list-style:none; }
+        .footer-links li { margin-bottom:var(--space-xs); }
+        .footer-links a { color:rgba(250,247,240,0.6); text-decoration:none; transition:var(--transition-fast); font-size:0.95rem; }
+        .footer-links a:hover { color:var(--gold); }
+        .footer-social { display:flex; gap:var(--space-sm); margin-top:var(--space-md); }
+        .social-link { width:40px; height:40px; background:rgba(255,255,255,0.1); border-radius:50%; display:flex; align-items:center; justify-content:center; transition:var(--transition-fast); }
+        .social-link:hover { background:var(--gold); }
+        .social-link svg { width:18px; height:18px; stroke:var(--cream); }
+        .social-link:hover svg { stroke:var(--ink); }
+        .footer-bottom { border-top:1px solid rgba(255,255,255,0.1); padding-top:var(--space-lg); display:flex; flex-direction:column; gap:var(--space-sm); align-items:center; text-align:center; }
+        @media (min-width:768px) { .footer-bottom { flex-direction:row; justify-content:space-between; text-align:left; } }
+        .footer-copyright { color:rgba(250,247,240,0.5); font-size:0.9rem; }
+        .footer-by { color:rgba(250,247,240,0.4); font-size:0.85rem; }
+
+        /* ===== SCROLL TOP ===== */
+        .scroll-top {
+            position:fixed; bottom:var(--space-lg); right:var(--space-lg);
+            width:48px; height:48px; background:var(--emerald); border:none; border-radius:50%;
+            display:flex; align-items:center; justify-content:center; cursor:pointer;
+            opacity:0; visibility:hidden; transition:var(--transition-fast); z-index:100;
+            box-shadow:0 4px 20px rgba(13,92,74,0.3);
+        }
+        .scroll-top.visible { opacity:1; visibility:visible; }
+        .scroll-top:hover { transform:translateY(-4px); background:var(--emerald-light); }
+        .scroll-top svg { width:20px; height:20px; stroke:var(--white); }
+
+        /* ===== ADMIN PANEL ===== */
+        .admin-panel {
+            display:none; position:fixed; inset:0; z-index:2000;
+            background:rgba(0,0,0,0.6); backdrop-filter:blur(8px);
+            align-items:center; justify-content:center;
+        }
+        .admin-panel.visible { display:flex; }
+        .admin-box {
+            background:var(--white); border-radius:24px; width:100%; max-width:900px;
+            max-height:90vh; overflow:hidden; display:flex; flex-direction:column;
+            margin: var(--space-sm); box-shadow:0 30px 80px rgba(0,0,0,0.3);
+        }
+        .admin-header {
+            padding:var(--space-md) var(--space-lg); background:linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+            display:flex; align-items:center; justify-content:space-between;
+        }
+        .admin-header h2 { font-family:var(--font-display); color:var(--white); font-size:1.4rem; }
+        .admin-close { background:rgba(255,255,255,0.1); border:none; color:var(--white); width:36px; height:36px; border-radius:50%; cursor:pointer; font-size:1.2rem; display:flex; align-items:center; justify-content:center; }
+        .admin-close:hover { background:rgba(255,255,255,0.2); }
+        .admin-body { padding:var(--space-lg); overflow-y:auto; flex:1; }
+        .admin-tabs { display:flex; gap:var(--space-xs); margin-bottom:var(--space-lg); border-bottom:2px solid var(--cream-dark); }
+        .admin-tab { padding:var(--space-xs) var(--space-md); cursor:pointer; font-family:var(--font-display); font-size:1rem; border:none; background:none; color:var(--ink-muted); border-bottom:3px solid transparent; margin-bottom:-2px; transition:var(--transition-fast); }
+        .admin-tab.active { color:var(--emerald); border-bottom-color:var(--emerald); }
+        .admin-pane { display:none; }
+        .admin-pane.active { display:block; }
+        .admin-section-title { font-family:var(--font-display); font-size:1.2rem; font-weight:600; color:var(--ink); margin-bottom:var(--space-md); }
+        .upload-zone { border:2px dashed var(--cream-dark); border-radius:16px; padding:var(--space-xl); text-align:center; cursor:pointer; transition:var(--transition-fast); }
+        .upload-zone:hover { border-color:var(--emerald); background:rgba(13,92,74,0.03); }
+        .upload-zone input { display:none; }
+        .upload-zone svg { width:40px; height:40px; stroke:var(--ink-muted); margin-bottom:var(--space-sm); }
+        .upload-zone p { color:var(--ink-muted); }
+        .upload-zone strong { color:var(--emerald); }
+        .admin-photos-preview { display:flex; flex-wrap:wrap; gap:var(--space-sm); margin-top:var(--space-md); }
+        .admin-photo-thumb { width:100px; height:100px; border-radius:12px; overflow:hidden; position:relative; background:var(--cream-dark); }
+        .admin-photo-thumb img { width:100%; height:100%; object-fit:cover; }
+        .admin-photo-del { position:absolute; top:4px; right:4px; background:rgba(220,50,50,0.85); border:none; color:#fff; border-radius:50%; width:22px; height:22px; cursor:pointer; font-size:0.8rem; display:flex; align-items:center; justify-content:center; }
+        .admin-audios-list { display:flex; flex-direction:column; gap:var(--space-sm); margin-top:var(--space-md); }
+        .admin-audio-item { background:var(--cream); border-radius:12px; padding:var(--space-sm) var(--space-md); display:flex; align-items:center; gap:var(--space-sm); }
+        .admin-audio-item audio { flex:1; }
+        .admin-audio-del { background:none; border:none; color:#cc4444; cursor:pointer; font-size:1.2rem; flex-shrink:0; }
+        .editable-texts { display:flex; flex-direction:column; gap:var(--space-md); }
+        .edit-field { }
+        .edit-field label { display:block; font-weight:600; margin-bottom:6px; color:var(--ink-light); font-size:0.95rem; }
+        .edit-field textarea { width:100%; padding:var(--space-sm); border:1.5px solid var(--cream-dark); border-radius:12px; font-family:var(--font-body); font-size:1rem; color:var(--ink); background:var(--cream); min-height:100px; resize:vertical; }
+        .edit-field textarea:focus { border-color:var(--emerald); outline:none; }
+        .admin-save-btn { background:var(--emerald); color:var(--white); border:none; padding:var(--space-sm) var(--space-lg); border-radius:100px; font-family:var(--font-display); font-size:1rem; cursor:pointer; margin-top:var(--space-md); transition:var(--transition-fast); }
+        .admin-save-btn:hover { background:var(--emerald-light); }
+        .admin-msg { display:none; background:rgba(13,92,74,0.1); color:var(--emerald); padding:var(--space-xs) var(--space-md); border-radius:8px; margin-top:var(--space-sm); font-size:0.95rem; }
+        .admin-msg.visible { display:block; }
+
+        /* ===== LOGIN MODAL ===== */
+        .login-modal { display:none; position:fixed; inset:0; z-index:3000; background:rgba(0,0,0,0.7); align-items:center; justify-content:center; }
+        .login-modal.visible { display:flex; }
+        .login-box { background:var(--white); border-radius:24px; padding:var(--space-xl); max-width:380px; width:100%; margin:var(--space-sm); text-align:center; box-shadow:0 30px 80px rgba(0,0,0,0.3); }
+        .login-box .logo-icon { margin:0 auto var(--space-md); width:60px; height:60px; }
+        .login-box h3 { font-family:var(--font-display); font-size:1.6rem; color:var(--ink); margin-bottom:var(--space-xs); }
+        .login-box p { color:var(--ink-muted); margin-bottom:var(--space-lg); }
+        .login-box input { width:100%; padding:var(--space-sm) var(--space-md); border:1.5px solid var(--cream-dark); border-radius:100px; font-size:1rem; outline:none; margin-bottom:var(--space-sm); text-align:center; letter-spacing:0.1em; }
+        .login-box input:focus { border-color:var(--emerald); }
+        .login-error { color:#cc4444; font-size:0.9rem; margin-bottom:var(--space-xs); display:none; }
+        .login-error.visible { display:block; }
+        .login-close-btn { background:none; border:none; color:var(--ink-muted); cursor:pointer; margin-top:var(--space-sm); font-size:0.9rem; }
+
+        /* ===== HIDDEN ADMIN TRIGGER ===== */
+        .admin-trigger { position:fixed; bottom:20px; left:20px; width:36px; height:36px; background:transparent; border:none; cursor:pointer; z-index:50; opacity:0; }
+
+        /* ANIMATION */
+        .fade-in { opacity:0; transform:translateY(30px); transition:opacity 0.6s ease, transform 0.6s ease; }
+        .fade-in.visible { opacity:1; transform:translateY(0); }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#accueil" class="logo">
+                <div class="logo-icon"></div>
+                <div class="logo-text">
+                    <span class="logo-title">Fityânu Sidqine</span>
+                    <span class="logo-arabic">فِتْيَانُ الصِّدْقِينَ</span>
+                </div>
+            </a>
+            <nav class="nav-desktop">
+                <div class="nav-dropdown">
+                    <a href="#baye-niass" class="nav-link">Baye Niass</a>
+                    <div class="nav-dropdown-content">
+                        <a href="#baye-niass" class="nav-dropdown-link">Biographie</a>
+                        <a href="#livres" class="nav-dropdown-link">Livres & Œuvres</a>
+                        <a href="#galerie-baye" class="nav-dropdown-link">Photos</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="#sangue-barham" class="nav-link">Sangue Barham</a>
+                    <div class="nav-dropdown-content">
+                        <a href="#sangue-barham" class="nav-dropdown-link">Biographie</a>
+                        <a href="#hikma" class="nav-dropdown-link">Hikma</a>
+                        <a href="#enseignements" class="nav-dropdown-link">Enseignements</a>
+                        <a href="#galerie-sangue" class="nav-dropdown-link">Photos</a>
+                    </div>
+                </div>
+                <a href="#hikma" class="nav-link">Hikma</a>
+                <a href="#enseignements" class="nav-link">Enseignements</a>
+                <a href="#livres" class="nav-link">Bibliothèque</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#accueil" class="mobile-nav-link">Accueil</a>
+        <a href="#baye-niass" class="mobile-nav-link">Biographie Baye Niass</a>
+        <a href="#sangue-barham" class="mobile-nav-link">Biographie Sangue Barham</a>
+        <a href="#hikma" class="mobile-nav-link">Hikma</a>
+        <a href="#enseignements" class="mobile-nav-link">Enseignements</a>
+        <a href="#livres" class="mobile-nav-link">Bibliothèque / Livres</a>
+        <a href="#galerie-baye" class="mobile-nav-link">Photos Baye Niass</a>
+        <a href="#galerie-sangue" class="mobile-nav-link">Photos Sangue Barham</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                <span>Plateforme Spirituelle Tidjaniyya</span>
+            </div>
+            <p class="hero-title-arabic">فِتْيَانُ الصِّدْقِينَ</p>
+            <h1 class="hero-title">Fityânu Sidqine</h1>
+            <p class="hero-subtitle">Héritage de Cheikh Ibrahim Niass (Baye Niass) et enseignements de Mawlana Sangue Barham Ndiaye</p>
+            <div class="hero-ctas">
+                <a href="#baye-niass" class="btn btn-primary">
+                    Découvrir
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a href="#enseignements" class="btn btn-outline">Écouter les Enseignements</a>
+            </div>
+            <div class="hero-portraits">
+                <div class="hero-portrait-card">
+                    <div class="hero-portrait-img" id="bayePortraitHero">
+                        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </div>
+                    <p class="hero-portrait-name">Cheikh Ibrahim Niass</p>
+                    <p class="hero-portrait-role">الشيخ إبراهيم نياس — Baye Niass</p>
+                </div>
+                <div class="hero-portrait-card">
+                    <div class="hero-portrait-img" id="sanguePortraitHero">
+                        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </div>
+                    <p class="hero-portrait-name">Mawlana Sangue Barham Ndiaye</p>
+                    <p class="hero-portrait-role">موالنا سانگي برهام نجاي</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK NAV -->
+    <div class="quick-nav">
+        <div class="quick-nav-inner">
+            <a href="#baye-niass" class="quick-card">
+                <div class="quick-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+                <div><p class="quick-card-title">Biographie</p><p class="quick-card-desc">Baye Niass & Sangue Barham</p></div>
+            </a>
+            <a href="#hikma" class="quick-card">
+                <div class="quick-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+                <div><p class="quick-card-title">Hikma</p><p class="quick-card-desc">Sagesses & Paroles</p></div>
+            </a>
+            <a href="#enseignements" class="quick-card">
+                <div class="quick-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+                <div><p class="quick-card-title">Enseignements</p><p class="quick-card-desc">Audio & Podcasts</p></div>
+            </a>
+            <a href="#livres" class="quick-card">
+                <div class="quick-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+                <div><p class="quick-card-title">Bibliothèque</p><p class="quick-card-desc">Livres & Œuvres</p></div>
+            </a>
+            <a href="#galerie-baye" class="quick-card">
+                <div class="quick-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+                <div><p class="quick-card-title">Photos</p><p class="quick-card-desc">Galerie photos</p></div>
+            </a>
+        </div>
+    </div>
+
+    <!-- ===== BAYE NIASS BIOGRAPHIE ===== -->
+    <section class="section bg-white fade-in" id="baye-niass">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Fondateur de la Tarbiyya</p>
+                <h2 class="section-title">Cheikh Ibrahim Niass</h2>
+                <p class="section-title-arabic">الشيخ إبراهيم نياس — بايي نياس</p>
+                <p class="section-desc">Pôle de l'époque, Saint de Kaolack, héritier de la Tariqa Tidjaniyya</p>
+            </div>
+            <div class="bio-grid">
+                <div class="bio-photo-box">
+                    <div class="bio-photo-main" id="bayePhotoMain">
+                        <svg class="ph-lg" viewBox="0 0 24 24" fill="none" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </div>
+                    <p class="bio-photo-name">Cheikh Ibrahim Niass</p>
+                    <p class="bio-photo-arabic">الشيخ إبراهيم نياس</p>
+                    <div class="bio-tags">
+                        <span class="bio-tag">1900–1975</span>
+                        <span class="bio-tag">Tidjaniyya</span>
+                        <span class="bio-tag">Sénégal</span>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <h2 id="baye-bio-titre">Biographie de Baye Niass</h2>
+                    <p id="baye-bio-intro">Cheikh Ibrahim Niass, connu sous le nom de Baye Niass (أبي نياس), est né le 8 Rajab 1318 H (1900) à Taïba Niassène, au Sénégal. Il est l'une des figures les plus importantes de la spiritualité islamique au XXe siècle et l'un des plus grands saints de la Tariqa Tidjaniyya.</p>
+                    <p id="baye-bio-texte">Petit-fils de Mame Abdoulaye Niass, il a reçu une formation spirituelle et religieuse exceptionnelle dès son plus jeune âge. Il a parcouru le monde entier pour diffuser les enseignements de la voie tijaniyya, depuis l'Afrique de l'Ouest jusqu'en Asie, au Moyen-Orient et au-delà. Il est le fondateur de la "Fayda Tidjaniyya", un courant de renouveau spirituel qui a touché des millions de croyants à travers le monde.</p>
+                    <div class="quote-block">
+                        <p>إِنِّي أَنَا الفَائِضُ الَّذِي فَاضَ مِنْهُ كُلُّ خَيْرٍ</p>
+                    </div>
+                    <p id="baye-bio-legacy">Il a laissé une œuvre littéraire considérable comprenant des livres de spiritualité, de jurisprudence islamique, de poésie et de correspondances. Son influence s'étend bien au-delà du Sénégal, touchant le Nigeria, le Ghana, le Soudan, l'Égypte et bien d'autres pays. Il est décédé le 26 Rajab 1395 H (1975) à Kaolack, Sénégal.</p>
+                    <div class="pillar-links" style="margin-top:var(--space-md)">
+                        <a href="#livres" class="pillar-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                            Ses Livres
+                        </a>
+                        <a href="#galerie-baye" class="pillar-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                            Galerie Photos
+                        </a>
+                        <a href="#hikma" class="pillar-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+                            Hikma & Sagesses
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE BAYE NIASS -->
+    <section class="section bg-cream fade-in" id="galerie-baye">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Galerie</p>
+                <h2 class="section-title">Photos de Baye Niass</h2>
+                <p class="section-title-arabic">صور الشيخ إبراهيم نياس</p>
+            </div>
+            <div class="gallery-grid" id="galleryBaye">
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SANGUE BARHAM BIOGRAPHIE ===== -->
+    <section class="section bg-white fade-in" id="sangue-barham">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Héritier Spirituel</p>
+                <h2 class="section-title">Mawlana Sangue Barham Ndiaye</h2>
+                <p class="section-title-arabic">موالنا سانگي برهام نجاي</p>
+                <p class="section-desc">Guide spirituel, Muqaddam de la Tariqa Tidjaniyya</p>
+            </div>
+            <div class="bio-grid">
+                <div class="bio-photo-box">
+                    <div class="bio-photo-main" id="sanguePhotoMain" style="background:linear-gradient(135deg, var(--blue-dark), var(--blue-med))">
+                        <svg class="ph-lg" viewBox="0 0 24 24" fill="none" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </div>
+                    <p class="bio-photo-name">Mawlana Sangue Barham Ndiaye</p>
+                    <p class="bio-photo-arabic" style="color:var(--blue-med)">موالنا سانگي برهام نجاي</p>
+                    <div class="bio-tags">
+                        <span class="bio-tag" style="background:var(--blue-med)">Sénégal</span>
+                        <span class="bio-tag" style="background:var(--blue-med)">Tidjaniyya</span>
+                        <span class="bio-tag" style="background:var(--blue-med)">Muqaddam</span>
+                    </div>
+                </div>
+                <div class="bio-content">
+                    <h2 id="sangue-bio-titre">Biographie de Mawlana Sangue Barham Ndiaye</h2>
+                    <p id="sangue-bio-intro">Mawlana Sangue Barham Ndiaye est un éminent guide spirituel de la Tariqa Tidjaniyya, héritier de la tradition spirituelle de Cheikh Ibrahim Niass (Baye Niass). Il est reconnu pour sa profonde connaissance des sciences islamiques, de la spiritualité soufie et de la tradition tidjaniyya.</p>
+                    <p id="sangue-bio-texte">Muqaddam autorisé, il consacre sa vie à transmettre les enseignements du Cheikh, à guider les disciples sur la voie de la réalisation spirituelle (Fayda), et à diffuser les hikam et les enseignements ésotériques de la tariqa. Ses séances de Tafsir, ses Hadaras et ses discours spirituels sont des sources d'illumination pour ses murides.</p>
+                    <div class="quote-block" style="border-color:var(--blue-med)">
+                        <p style="color:var(--blue-med)">الطريقة التجانية طريق النور والمحبة</p>
+                    </div>
+                    <p id="sangue-bio-legacy">Ses enseignements couvrent le Tafsir du Saint Coran, les Hikam (sagesses spirituelles), le Zikr, et les fondements de la voie tidjaniyya. Il perpétue avec dévotion l'héritage lumineux de Baye Niass auprès de ses disciples au Sénégal et dans la diaspora.</p>
+                    <div class="pillar-links" style="margin-top:var(--space-md)">
+                        <a href="#hikma" class="pillar-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+                            Hikma
+                        </a>
+                        <a href="#enseignements" class="pillar-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                            Enseignements Audio
+                        </a>
+                        <a href="#galerie-sangue" class="pillar-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                            Galerie Photos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE SANGUE BARHAM -->
+    <section class="section fade-in" style="background:var(--cream-dark)" id="galerie-sangue">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Galerie</p>
+                <h2 class="section-title">Photos de Sangue Barham Ndiaye</h2>
+                <p class="section-title-arabic" style="color:var(--blue-med)">صور موالنا سانگي برهام نجاي</p>
+            </div>
+            <div class="gallery-grid" id="gallerySangue">
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+                <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><p>Photo à venir</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HIKMA ===== -->
+    <section class="section bg-white fade-in" id="hikma">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Sagesses Spirituelles</p>
+                <h2 class="section-title">Hikma</h2>
+                <p class="section-title-arabic">الحِكَم</p>
+                <p class="section-desc">Paroles de sagesse transmises par Mawlana Sangue Barham Ndiaye, héritées de Baye Niass</p>
+            </div>
+            <div class="hikma-grid" id="hikmaGrid">
+                <div class="hikma-card">
+                    <div class="hikma-number">١</div>
+                    <p class="hikma-arabic" id="hikma-1-ar">مَنْ عَرَفَ نَفْسَهُ فَقَدْ عَرَفَ رَبَّهُ</p>
+                    <p class="hikma-french" id="hikma-1-fr">Celui qui se connaît lui-même connaît son Seigneur.</p>
+                    <p class="hikma-source">— Tradition soufie, héritage de Baye Niass</p>
+                </div>
+                <div class="hikma-card">
+                    <div class="hikma-number">٢</div>
+                    <p class="hikma-arabic" id="hikma-2-ar">لَا تَنْظُرْ إِلَى صِغَرِ الذَّنْبِ وَلَكِنِ انْظُرْ إِلَى مَنْ عَصَيْتَ</p>
+                    <p class="hikma-french" id="hikma-2-fr">Ne regarde pas la petitesse du péché, mais regarde Celui que tu as désobéi.</p>
+                    <p class="hikma-source">— Enseignements Tidjaniyya</p>
+                </div>
+                <div class="hikma-card">
+                    <div class="hikma-number">٣</div>
+                    <p class="hikma-arabic" id="hikma-3-ar">الطريق إلى الله تبارك وتعالى هو الذكر الدائم والتوبة النصوح</p>
+                    <p class="hikma-french" id="hikma-3-fr">La voie vers Allah, béni et exalté soit-Il, est le dhikr constant et la repentance sincère.</p>
+                    <p class="hikma-source">— Mawlana Sangue Barham Ndiaye</p>
+                </div>
+                <div class="hikma-card">
+                    <div class="hikma-number">٤</div>
+                    <p class="hikma-arabic" id="hikma-4-ar">الفقر الحقيقي ليس فقر المال بل فقر القلب عن محبة الله</p>
+                    <p class="hikma-french" id="hikma-4-fr">La vraie pauvreté n'est pas le manque de richesse, mais l'absence de l'amour d'Allah dans le cœur.</p>
+                    <p class="hikma-source">— Fayda Tidjaniyya</p>
+                </div>
+                <div class="hikma-card">
+                    <div class="hikma-number">٥</div>
+                    <p class="hikma-arabic" id="hikma-5-ar">صُحْبَةُ الأَوْلِيَاءِ غَنِيمَةٌ لَا تُعَادَلُ بِشَيْءٍ</p>
+                    <p class="hikma-french" id="hikma-5-fr">La compagnie des saints est un butin qui ne se compare à rien.</p>
+                    <p class="hikma-source">— Cheikh Ibrahim Niass</p>
+                </div>
+                <div class="hikma-card">
+                    <div class="hikma-number">٦</div>
+                    <p class="hikma-arabic" id="hikma-6-ar">مَنْ أَحَبَّ شَيْئًا أَكْثَرَ مِنْ ذِكْرِهِ فَقَدْ أُسِرَ بِهِ</p>
+                    <p class="hikma-french" id="hikma-6-fr">Celui qui aime quelque chose plus que son dhikr en est prisonnier.</p>
+                    <p class="hikma-source">— Enseignements de la Tariqa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ENSEIGNEMENTS ===== -->
+    <section class="section fade-in" style="background:var(--cream-dark)" id="enseignements">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Audio & Vidéo</p>
+                <h2 class="section-title">Enseignements</h2>
+                <p class="section-title-arabic" style="color:var(--blue-med)">التعليم والتربية</p>
+                <p class="section-desc">Hadaras, Tafsirs et enseignements de Mawlana Sangue Barham Ndiaye</p>
+            </div>
+            <div class="enseignement-grid" id="enseignementGrid">
+                <div class="ens-card">
+                    <div class="ens-cover audio">
+                        <div class="ens-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+                        <span class="ens-badge">Hadara</span>
+                    </div>
+                    <div class="ens-body">
+                        <h3 class="ens-title">Hadara Spéciale — Gamou</h3>
+                        <div class="ens-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Mawlana Sangue Barham Ndiaye</div>
+                        <div class="audio-player"><audio controls preload="none"><source src="#" type="audio/mpeg">Votre navigateur ne supporte pas l'audio.</audio></div>
+                    </div>
+                </div>
+                <div class="ens-card">
+                    <div class="ens-cover tafsir">
+                        <div class="ens-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+                        <span class="ens-badge">Tafsir</span>
+                    </div>
+                    <div class="ens-body">
+                        <h3 class="ens-title">Tafsir Sourate Al-Fatiha</h3>
+                        <div class="ens-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Mawlana Sangue Barham Ndiaye</div>
+                        <div class="audio-player"><audio controls preload="none"><source src="#" type="audio/mpeg">Votre navigateur ne supporte pas l'audio.</audio></div>
+                    </div>
+                </div>
+                <div class="ens-card">
+                    <div class="ens-cover hikma">
+                        <div class="ens-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+                        <span class="ens-badge">Hikma</span>
+                    </div>
+                    <div class="ens-body">
+                        <h3 class="ens-title">Les étapes du cheminement spirituel</h3>
+                        <div class="ens-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Mawlana Sangue Barham Ndiaye</div>
+                        <div class="audio-player"><audio controls preload="none"><source src="#" type="audio/mpeg">Votre navigateur ne supporte pas l'audio.</audio></div>
+                    </div>
+                </div>
+                <!-- Audios uploadés par l'admin s'ajouteront ici dynamiquement -->
+            </div>
+            <div id="adminAudiosDisplay"></div>
+        </div>
+    </section>
+
+    <!-- ===== BIBLIOTHÈQUE / LIVRES ===== -->
+    <section class="section bg-white fade-in" id="livres">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Bibliothèque</p>
+                <h2 class="section-title">Livres & Œuvres</h2>
+                <p class="section-title-arabic">المكتبة — مؤلفات الشيخ</p>
+                <p class="section-desc">Œuvres de Cheikh Ibrahim Niass et recommandations de Mawlana Sangue Barham Ndiaye</p>
+            </div>
+            <div class="library-grid">
+                <a href="#" class="book-card">
+                    <div class="book-cover">
+                        <div class="book-cover-inner"><span class="book-cover-text">رُوحُ الأَدَب</span></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Ruh al-Adab</h3>
+                        <p class="book-author">Cheikh Ibrahim Niass</p>
+                        <div class="book-meta"><span class="book-tag">Arabe</span><span class="book-tag">PDF</span></div>
+                    </div>
+                </a>
+                <a href="#" class="book-card">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#4a3728,#6b4e37)">
+                        <div class="book-cover-inner"><span class="book-cover-text">كَاشِفُ الإِلْبَاس</span></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Kashif al-Ilbas</h3>
+                        <p class="book-author">Cheikh Ibrahim Niass</p>
+                        <div class="book-meta"><span class="book-tag">Arabe</span><span class="book-tag">PDF</span></div>
+                    </div>
+                </a>
+                <a href="#" class="book-card">
+                    <div class="book-cover" style="background:linear-gradient(135deg,var(--blue-dark),var(--blue-med))">
+                        <div class="book-cover-inner"><span class="book-cover-text">دِيوَان</span></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Diwan — Recueil poétique</h3>
+                        <p class="book-author">Cheikh Ibrahim Niass</p>
+                        <div class="book-meta"><span class="book-tag">Arabe</span><span class="book-tag">Poésie</span></div>
+                    </div>
+                </a>
+                <a href="#" class="book-card">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#6b4423,#8b5a2b)">
+                        <div class="book-cover-inner"><span class="book-cover-text">جَوَاهِرُ الرَّسَائِل</span></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Jawahir al-Rasa'il</h3>
+                        <p class="book-author">Cheikh Ibrahim Niass</p>
+                        <div class="book-meta"><span class="book-tag">Arabe</span><span class="book-tag">Lettres</span></div>
+                    </div>
+                </a>
+                <a href="#" class="book-card">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#2d6a4f,#52b788)">
+                        <div class="book-cover-inner"><span class="book-cover-text">الفَيْضَة</span></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">La Fayda — La Déversée Spirituelle</h3>
+                        <p class="book-author">Cheikh Ibrahim Niass</p>
+                        <div class="book-meta"><span class="book-tag">Spiritualité</span><span class="book-tag">PDF</span></div>
+                    </div>
+                </a>
+                <a href="#" class="book-card">
+                    <div class="book-cover" style="background:linear-gradient(135deg,#5c3566,#7b4f8a)">
+                        <div class="book-cover-inner"><span class="book-cover-text">إِجَازَات</span></div>
+                    </div>
+                    <div class="book-info">
+                        <h3 class="book-title">Ijazat — Autorisations spirituelles</h3>
+                        <p class="book-author">Cheikh Ibrahim Niass</p>
+                        <div class="book-meta"><span class="book-tag">Arabe</span><span class="book-tag">Ijaza</span></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="section newsletter-section fade-in">
+        <div class="pattern-overlay"></div>
+        <div class="section-inner">
+            <div class="newsletter-content">
+                <p class="section-label">Restez Connectés</p>
+                <h2 class="section-title">Recevez les Enseignements</h2>
+                <p class="section-desc">Inscrivez-vous pour recevoir les derniers enseignements, nouveaux audios et annonces</p>
+                <form class="newsletter-form" onsubmit="return false;">
+                    <input type="email" class="newsletter-input" placeholder="Votre adresse email">
+                    <button type="submit" class="btn btn-primary">S'abonner</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section bg-cream fade-in" id="contact">
+        <div class="section-inner">
+            <div class="section-header">
+                <p class="section-label">Nous Contacter</p>
+                <h2 class="section-title">Contact</h2>
+                <p class="section-desc">Pour toute question spirituelle, demande de contact ou partenariat</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Fityânu Sidqine</h3>
+                    <p>Pour rejoindre la communauté, recevoir des informations sur les événements spirituels ou poser vos questions, n'hésitez pas à nous contacter.</p>
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.36a16 16 0 0 0 5.55 5.55l1.41-1.41a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.72 15z"/></svg></div>
+                        <div class="contact-item-text">
+                            <strong>Téléphone / WhatsApp</strong>
+                            <a href="tel:+221770221129">+221 77 022 11 29</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                        <div class="contact-item-text">
+                            <strong>Email</strong>
+                            <a href="mailto:kandji148@gmail.com">kandji148@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+                        <div class="contact-item-text">
+                            <strong>WhatsApp</strong>
+                            <a href="https://wa.me/221770221129" target="_blank">+221 77 022 11 29</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></div>
+                        <div class="contact-item-text">
+                            <strong>YouTube</strong>
+                            <a href="https://www.youtube.com/@Fityanousidkhine" target="_blank">@Fityanousidkhine</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 style="font-family:var(--font-display);font-size:1.5rem;font-weight:600;margin-bottom:var(--space-md)">Envoyer un message</h3>
+                    <form onsubmit="sendContactForm(event)">
+                        <div class="form-group">
+                            <label>Votre nom</label>
+                            <input type="text" placeholder="Prénom Nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="email@exemple.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Sujet</label>
+                            <input type="text" placeholder="Objet de votre message">
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="Votre message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon"></div>
+                        <span class="footer-logo-text">Fityânu Sidqine</span>
+                    </div>
+                    <p class="footer-desc">Plateforme dédiée à la préservation et au partage de l'héritage spirituel de Cheikh Ibrahim Niass et des enseignements de Mawlana Sangue Barham Ndiaye.</p>
+                    <div class="footer-contact-info">
+                        📞 <a href="tel:+221770221129">+221 77 022 11 29</a><br>
+                        ✉️ <a href="mailto:kandji148@gmail.com">kandji148@gmail.com</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@Fityanousidkhine" class="social-link" target="_blank" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </a>
+                        <a href="https://wa.me/221770221129" class="social-link" target="_blank" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Baye Niass</h4>
+                    <ul class="footer-links">
+                        <li><a href="#baye-niass">Biographie</a></li>
+                        <li><a href="#galerie-baye">Photos</a></li>
+                        <li><a href="#livres">Œuvres & Livres</a></li>
+                        <li><a href="#hikma">Hikma</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Sangue Barham</h4>
+                    <ul class="footer-links">
+                        <li><a href="#sangue-barham">Biographie</a></li>
+                        <li><a href="#galerie-sangue">Photos</a></li>
+                        <li><a href="#hikma">Hikma</a></li>
+                        <li><a href="#enseignements">Enseignements</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#livres">Bibliothèque</a></li>
+                        <li><a href="#enseignements">Podcasts & Audio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024–2025 Fityânu Sidqine. Tous droits réservés.</p>
+                <p class="footer-by">Créé par <strong style="color:var(--gold)">MK</strong> · <a href="mailto:kandji148@gmail.com" style="color:var(--gold-muted)">kandji148@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TOP -->
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+    </button>
+
+    <!-- ADMIN TRIGGER (invisible, bottom-left, triple-click) -->
+    <button class="admin-trigger" id="adminTrigger" title="Admin"></button>
+
+    <!-- LOGIN MODAL -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-box">
+            <div class="logo-icon" style="margin:0 auto var(--space-md)"></div>
+            <h3>Espace Admin</h3>
+            <p>Entrez le mot de passe administrateur</p>
+            <p class="login-error" id="loginError">Mot de passe incorrect</p>
+            <input type="password" id="loginPassword" placeholder="••••••••" onkeydown="if(event.key==='Enter') checkLogin()">
+            <button class="btn btn-primary" onclick="checkLogin()" style="width:100%;justify-content:center">Connexion</button>
+            <br>
+            <button class="login-close-btn" onclick="closeLogin()">Annuler</button>
+        </div>
+    </div>
+
+    <!-- ADMIN PANEL -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-box">
+            <div class="admin-header">
+                <h2>🔐 Panneau Administrateur — Fityânu Sidqine</h2>
+                <button class="admin-close" onclick="closeAdmin()">✕</button>
+            </div>
+            <div class="admin-body">
+                <div class="admin-tabs">
+                    <button class="admin-tab active" onclick="switchAdminTab('photos')">📸 Photos</button>
+                    <button class="admin-tab" onclick="switchAdminTab('audio')">🎵 Audio</button>
+                    <button class="admin-tab" onclick="switchAdminTab('textes')">📝 Textes</button>
+                </div>
+
+                <!-- PHOTOS TAB -->
+                <div class="admin-pane active" id="admin-pane-photos">
+                    <p class="admin-section-title">Gérer les Photos</p>
+                    
+                    <p style="font-weight:600;margin-bottom:var(--space-sm)">Photo principale — Baye Niass</p>
+                    <label class="upload-zone" onclick="document.getElementById('uploadBayeMain').click()">
+                        <input type="file" id="uploadBayeMain" accept="image/*" onchange="uploadMainPhoto('baye',this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                        <p><strong>Cliquez</strong> ou glissez une photo de Baye Niass</p>
+                    </label>
+                    
+                    <p style="font-weight:600;margin:var(--space-md) 0 var(--space-sm)">Photo principale — Sangue Barham Ndiaye</p>
+                    <label class="upload-zone" onclick="document.getElementById('uploadSangueMain').click()">
+                        <input type="file" id="uploadSangueMain" accept="image/*" onchange="uploadMainPhoto('sangue',this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                        <p><strong>Cliquez</strong> ou glissez une photo de Sangue Barham Ndiaye</p>
+                    </label>
+
+                    <p style="font-weight:600;margin:var(--space-md) 0 var(--space-sm)">Galerie Photos — Baye Niass</p>
+                    <label class="upload-zone" onclick="document.getElementById('uploadGalleryBaye').click()">
+                        <input type="file" id="uploadGalleryBaye" accept="image/*" multiple onchange="uploadGalleryPhotos('baye',this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <p><strong>Cliquez</strong> ou glissez des photos (plusieurs possibles)</p>
+                    </label>
+                    <div class="admin-photos-preview" id="previewGalleryBaye"></div>
+
+                    <p style="font-weight:600;margin:var(--space-md) 0 var(--space-sm)">Galerie Photos — Sangue Barham Ndiaye</p>
+                    <label class="upload-zone" onclick="document.getElementById('uploadGallerySangue').click()">
+                        <input type="file" id="uploadGallerySangue" accept="image/*" multiple onchange="uploadGalleryPhotos('sangue',this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <p><strong>Cliquez</strong> ou glissez des photos (plusieurs possibles)</p>
+                    </label>
+                    <div class="admin-photos-preview" id="previewGallerySangue"></div>
+                    
+                    <div class="admin-msg" id="msgPhotos">✅ Photos mises à jour avec succès !</div>
+                </div>
+
+                <!-- AUDIO TAB -->
+                <div class="admin-pane" id="admin-pane-audio">
+                    <p class="admin-section-title">Ajouter des Fichiers Audio</p>
+                    <label class="upload-zone" onclick="document.getElementById('uploadAudio').click()">
+                        <input type="file" id="uploadAudio" accept="audio/*" multiple onchange="uploadAudioFiles(this)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        <p><strong>Cliquez</strong> ou glissez vos fichiers audio (MP3, M4A, etc.)</p>
+                    </label>
+                    <div class="admin-audios-list" id="adminAudiosList"></div>
+                    <div class="admin-msg" id="msgAudio">✅ Audio ajouté avec succès !</div>
+                </div>
+
+                <!-- TEXTES TAB -->
+                <div class="admin-pane" id="admin-pane-textes">
+                    <p class="admin-section-title">Modifier les Textes du Site</p>
+                    <div class="editable-texts">
+                        <div class="edit-field">
+                            <label>Biographie Baye Niass — Introduction</label>
+                            <textarea id="edit-baye-bio-intro"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Biographie Baye Niass — Corps du texte</label>
+                            <textarea id="edit-baye-bio-texte"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Biographie Baye Niass — Héritage</label>
+                            <textarea id="edit-baye-bio-legacy"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Biographie Sangue Barham — Introduction</label>
+                            <textarea id="edit-sangue-bio-intro"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Biographie Sangue Barham — Corps du texte</label>
+                            <textarea id="edit-sangue-bio-texte"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Biographie Sangue Barham — Héritage</label>
+                            <textarea id="edit-sangue-bio-legacy"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Hikma 1 — Arabe</label>
+                            <textarea id="edit-hikma-1-ar" rows="2"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Hikma 1 — Traduction française</label>
+                            <textarea id="edit-hikma-1-fr" rows="2"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Hikma 2 — Arabe</label>
+                            <textarea id="edit-hikma-2-ar" rows="2"></textarea>
+                        </div>
+                        <div class="edit-field">
+                            <label>Hikma 2 — Traduction française</label>
+                            <textarea id="edit-hikma-2-fr" rows="2"></textarea>
+                        </div>
+                    </div>
+                    <button class="admin-save-btn" onclick="saveTextes()">💾 Sauvegarder les modifications</button>
+                    <div class="admin-msg" id="msgTextes">✅ Textes sauvegardés avec succès !</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // ===================== NAVIGATION =====================
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 50);
+        document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+    });
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenuBtn.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+        document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(l => {
+        l.addEventListener('click', () => {
+            mobileMenuBtn.classList.remove('active');
+            mobileMenu.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+    });
+
+    document.getElementById('scrollTop').addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+    // Fade-in on scroll
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+    }, {threshold: 0.08, rootMargin: '0px 0px -40px 0px'});
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // ===================== CONTACT FORM =====================
+    function sendContactForm(e) {
+        e.preventDefault();
+        alert('✅ Merci pour votre message ! Nous vous répondrons bientôt.');
+    }
+
+    // ===================== ADMIN AUTH =====================
+    // Le mot de passe admin est : FityanuAdmin2024
+    const ADMIN_PASSWORD = 'FityanuAdmin2024';
+    let adminLoggedIn = false;
+
+    // Triple-click sur le trigger caché pour ouvrir le login
+    let triggerClicks = 0;
+    document.getElementById('adminTrigger').addEventListener('click', () => {
+        triggerClicks++;
+        if(triggerClicks >= 3) { triggerClicks = 0; openLogin(); }
+        setTimeout(() => triggerClicks = 0, 1500);
+    });
+
+    // Raccourci clavier: Ctrl+Shift+A
+    document.addEventListener('keydown', e => {
+        if(e.ctrlKey && e.shiftKey && e.key === 'A') openLogin();
+    });
+
+    function openLogin() {
+        if(adminLoggedIn) { openAdmin(); return; }
+        document.getElementById('loginModal').classList.add('visible');
+        setTimeout(() => document.getElementById('loginPassword').focus(), 100);
+    }
+    function closeLogin() {
+        document.getElementById('loginModal').classList.remove('visible');
+        document.getElementById('loginPassword').value = '';
+        document.getElementById('loginError').classList.remove('visible');
+    }
+    function checkLogin() {
+        const pw = document.getElementById('loginPassword').value;
+        if(pw === ADMIN_PASSWORD) {
+            adminLoggedIn = true;
+            closeLogin();
+            openAdmin();
+        } else {
+            document.getElementById('loginError').classList.add('visible');
+        }
+    }
+
+    // ===================== ADMIN PANEL =====================
+    function openAdmin() {
+        document.getElementById('adminPanel').classList.add('visible');
+        loadTexteFields();
+        renderAdminAudios();
+        renderAdminGalleries();
+    }
+    function closeAdmin() {
+        document.getElementById('adminPanel').classList.remove('visible');
+    }
+    function switchAdminTab(tab) {
+        document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.admin-pane').forEach(p => p.classList.remove('active'));
+        event.target.classList.add('active');
+        document.getElementById('admin-pane-'+tab).classList.add('active');
+    }
+
+    // ===================== STORAGE =====================
+    function getStorage(key, def=[]) {
+        try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : def; } catch { return def; }
+    }
+    function setStorage(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch(e) { console.warn('Storage full'); } }
+
+    // ===================== PHOTOS =====================
+    function uploadMainPhoto(who, input) {
+        const file = input.files[0];
+        if(!file) return;
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            const data = e.target.result;
+            setStorage('mainPhoto_'+who, data);
+            applyMainPhoto(who, data);
+            showMsg('msgPhotos');
+        };
+        reader.readAsDataURL(file);
+    }
+
+    function applyMainPhoto(who, data) {
+        if(who === 'baye') {
+            const el = document.getElementById('bayePhotoMain');
+            el.innerHTML = `<img src="${data}" style="width:100%;height:100%;object-fit:cover;border-radius:50%" alt="Baye Niass">`;
+            const hero = document.getElementById('bayePortraitHero');
+            hero.innerHTML = `<img src="${data}" alt="Baye Niass" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`;
+        } else {
+            const el = document.getElementById('sanguePhotoMain');
+            el.innerHTML = `<img src="${data}" style="width:100%;height:100%;object-fit:cover;border-radius:20px" alt="Sangue Barham Ndiaye">`;
+            const hero = document.getElementById('sanguePortraitHero');
+            hero.innerHTML = `<img src="${data}" alt="Sangue Barham Ndiaye" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`;
+        }
+    }
+
+    function uploadGalleryPhotos(who, input) {
+        const files = Array.from(input.files);
+        if(!files.length) return;
+        const existing = getStorage('gallery_'+who, []);
+        let count = 0;
+        files.forEach(file => {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                existing.push(e.target.result);
+                count++;
+                if(count === files.length) {
+                    setStorage('gallery_'+who, existing);
+                    renderGallery(who, existing);
+                    renderAdminGalleryPreview(who, existing);
+                    showMsg('msgPhotos');
+                }
+            };
+            reader.readAsDataURL(file);
+        });
+    }
+
+    function renderGallery(who, photos) {
+        const grid = document.getElementById('gallery'+(who==='baye'?'Baye':'Sangue'));
+        if(!photos.length) return;
+        grid.innerHTML = photos.map((src,i) => `
+            <div class="gallery-item"><img src="${src}" alt="Photo ${i+1}" loading="lazy"></div>
+        `).join('');
+    }
+
+    function renderAdminGalleryPreview(who, photos) {
+        const preview = document.getElementById('previewGallery'+(who==='baye'?'Baye':'Sangue'));
+        preview.innerHTML = photos.map((src,i) => `
+            <div class="admin-photo-thumb">
+                <img src="${src}" alt="${i}">
+                <button class="admin-photo-del" onclick="deleteGalleryPhoto('${who}',${i})">✕</button>
+            </div>
+        `).join('');
+    }
+
+    function deleteGalleryPhoto(who, idx) {
+        const photos = getStorage('gallery_'+who, []);
+        photos.splice(idx,1);
+        setStorage('gallery_'+who, photos);
+        renderGallery(who, photos);
+        renderAdminGalleryPreview(who, photos);
+    }
+
+    function renderAdminGalleries() {
+        ['baye','sangue'].forEach(who => {
+            const photos = getStorage('gallery_'+who,[]);
+            renderAdminGalleryPreview(who, photos);
+        });
+    }
+
+    // ===================== AUDIO =====================
+    function uploadAudioFiles(input) {
+        const files = Array.from(input.files);
+        if(!files.length) return;
+        const existing = getStorage('audios', []);
+        let count = 0;
+        files.forEach(file => {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                existing.push({ name: file.name, data: e.target.result, type: file.type });
+                count++;
+                if(count === files.length) {
+                    setStorage('audios', existing);
+                    renderAdminAudios();
+                    renderPublicAudios();
+                    showMsg('msgAudio');
+                }
+            };
+            reader.readAsDataURL(file);
+        });
+    }
+
+    function renderAdminAudios() {
+        const audios = getStorage('audios', []);
+        const list = document.getElementById('adminAudiosList');
+        list.innerHTML = audios.length ? audios.map((a,i) => `
+            <div class="admin-audio-item">
+                <svg style="width:20px;height:20px;stroke:var(--gold);flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/></svg>
+                <audio controls style="flex:1"><source src="${a.data}" type="${a.type}"></audio>
+                <span style="font-size:0.8rem;color:var(--ink-muted);max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${a.name}</span>
+                <button class="admin-audio-del" onclick="deleteAudio(${i})">🗑</button>
+            </div>
+        `).join('') : '<p style="color:var(--ink-muted);font-style:italic">Aucun audio uploadé pour l\'instant.</p>';
+    }
+
+    function renderPublicAudios() {
+        const audios = getStorage('audios', []);
+        const display = document.getElementById('adminAudiosDisplay');
+        if(!audios.length) { display.innerHTML=''; return; }
+        display.innerHTML = `
+            <div style="margin-top:var(--space-xl)">
+                <h3 style="font-family:var(--font-display);font-size:1.3rem;font-weight:600;margin-bottom:var(--space-md);color:var(--ink)">
+                    Enseignements Récents Ajoutés
+                </h3>
+                <div class="enseignement-grid">
+                ${audios.map((a,i) => `
+                    <div class="ens-card">
+                        <div class="ens-cover audio">
+                            <div class="ens-icon"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/></svg></div>
+                        </div>
+                        <div class="ens-body">
+                            <h3 class="ens-title">${a.name.replace(/\.[^.]+$/,'')}</h3>
+                            <div class="audio-player"><audio controls style="width:100%"><source src="${a.data}" type="${a.type}"></audio></div>
+                        </div>
+                    </div>
+                `).join('')}
+                </div>
+            </div>
+        `;
+    }
+
+    function deleteAudio(idx) {
+        const audios = getStorage('audios', []);
+        audios.splice(idx,1);
+        setStorage('audios', audios);
+        renderAdminAudios();
+        renderPublicAudios();
+    }
+
+    // ===================== TEXTES =====================
+    const textIds = ['baye-bio-intro','baye-bio-texte','baye-bio-legacy','sangue-bio-intro','sangue-bio-texte','sangue-bio-legacy','hikma-1-ar','hikma-1-fr','hikma-2-ar','hikma-2-fr'];
+
+    function loadTexteFields() {
+        textIds.forEach(id => {
+            const el = document.getElementById(id);
+            const editEl = document.getElementById('edit-'+id);
+            if(el && editEl) editEl.value = el.textContent;
+        });
+    }
+
+    function saveTextes() {
+        textIds.forEach(id => {
+            const editEl = document.getElementById('edit-'+id);
+            const el = document.getElementById(id);
+            if(editEl && el) {
+                el.textContent = editEl.value;
+                setStorage('text_'+id, editEl.value);
+            }
+        });
+        showMsg('msgTextes');
+    }
+
+    function loadSavedTextes() {
+        textIds.forEach(id => {
+            const saved = localStorage.getItem('text_'+id);
+            if(saved) {
+                const el = document.getElementById(id);
+                if(el) el.textContent = saved;
+            }
+        });
+    }
+
+    // ===================== SHOW MSG =====================
+    function showMsg(id) {
+        const el = document.getElementById(id);
+        el.classList.add('visible');
+        setTimeout(() => el.classList.remove('visible'), 3000);
+    }
+
+    // ===================== INIT =====================
+    window.addEventListener('DOMContentLoaded', () => {
+        // Charger les textes sauvegardés
+        loadSavedTextes();
+        
+        // Charger les photos principales
+        const bayePhoto = localStorage.getItem('mainPhoto_baye');
+        if(bayePhoto) applyMainPhoto('baye', bayePhoto);
+        const sanguePhoto = localStorage.getItem('mainPhoto_sangue');
+        if(sanguePhoto) applyMainPhoto('sangue', sanguePhoto);
+        
+        // Charger les galeries
+        ['baye','sangue'].forEach(who => {
+            const photos = getStorage('gallery_'+who,[]);
+            if(photos.length) renderGallery(who, photos);
+        });
+        
+        // Charger les audios publics
+        renderPublicAudios();
+    });
+    </script>
+</body>
+</html>
